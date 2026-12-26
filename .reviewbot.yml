@@ -1,3 +1,2 @@
 analyses:
-  - junit
-  - pmd
+  - spotbugs
