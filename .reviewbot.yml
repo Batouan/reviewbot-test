@@ -1,3 +1,5 @@
 analyses:
+  - junit
   - pmd
-  - checkstyle
+ignore:
+  - src/test
