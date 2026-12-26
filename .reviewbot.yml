@@ -1,5 +1,3 @@
 analyses:
   - junit
   - pmd
-ignore:
-  - src/test
